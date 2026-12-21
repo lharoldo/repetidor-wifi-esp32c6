@@ -1,0 +1,7 @@
+repetidor.env
+.env
+fw/
+*.bin
+__pycache__/
+*.pyc
+venv/
